@@ -1,0 +1,11 @@
+name: toy-model-optimizer
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - transformers>=4.30,<5.0
+    - tokenizers>=0.15
+    - numpy>=1.24
